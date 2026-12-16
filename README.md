@@ -54,6 +54,22 @@ pseudopotentials are installed separately and keep their own licences); the CRES
 icons; retained evidence and build output; the AWS deployment scripts and the maintainer's internal operating notes. This
 repository is an export without history, so it is not a mirror of the maintainer's private working repository.
 
+## Roadmap: open development
+
+Today ChemDFT is developed in a private repository, because that repository also holds the infrastructure settings of
+the hosted service. Each release is exported here as one commit. The plan for moving development into the open has three
+steps, in this order:
+
+1. **This repository stays the place to read, run and review the code.** Questions, bug reports and suggestions go to
+   the public [issue tracker](https://github.com/TabAh007/chemdft-open/issues), and small, well-described tasks are
+   labelled `good first issue` as starter issues for new contributors.
+2. **A public call for a co-maintainer.** ChemDFT is looking for a co-maintainer with a computational-chemistry or
+   research-software-engineering background. The call and how the role works are in [GOVERNANCE.md](GOVERNANCE.md).
+3. **Daily development moves into this repository.** Once the infrastructure settings are separated from the code,
+   day-to-day development, pull requests and review happen here in public, not only at release time.
+
+There are no dates on these steps. This section is updated as each one happens.
+
 ## Self-hosting
 
 Short version (full guide: [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md)):
